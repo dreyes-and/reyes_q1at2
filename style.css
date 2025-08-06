@@ -1,0 +1,79 @@
+/* Base styles for desktop */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    height: 10vh;
+    border: 1px solid black;
+    text-align: center;
+    line-height: 10vh;
+}
+
+.layout {
+    display: flex;
+    width: 100%;
+}
+
+.left,
+.right {
+    height: 70vh;
+    width: 10vw;
+    border: 1px solid black;
+    text-align: center;
+    line-height: 70vh;
+}
+
+.mid {
+    width: 80vw;
+    display: flex;
+    flex-direction: column;
+    gap: 1vh;
+}
+
+.article {
+    height: 20vh;
+    border: 1px solid black;
+}
+
+.content {
+    height: 35vh;
+    border: 1px solid black;
+    width: 100%;
+}
+
+.subcontent {
+    height: 20vh;
+    border: 1px solid black;
+}
+
+.footer {
+    height: 10vh;
+    border: 1px solid black;
+    text-align: center;
+    line-height: 10vh;
+}
+
+/* Responsive styles for mobile */
+@media screen and (max-width: 600px) {
+    .layout {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .left,
+    .right {
+        width: 100vw;
+        height: 10vh;
+        line-height: 10vh;
+    }
+    .mid {
+        width: 100vw;
+    }
+    .article,
+    .content,
+    .subcontent {
+        height: 15vh;
+    }
+}
